@@ -1,5 +1,5 @@
 # ✨ Twiggy Genie – AI-Powered Food Discovery & Ordering Assistant
-https://vercel.com/new
+https://twiggygenie-topaz.vercel.app/
 
 Twiggy Genie is an AI-powered food discovery and ordering assistant designed to make finding and ordering food easier through natural language conversations.
 
